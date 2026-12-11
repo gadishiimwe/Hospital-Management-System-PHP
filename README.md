@@ -39,15 +39,12 @@ The application supports three main user roles:
 ## Project Purpose
 
 The project demonstrates how a web application can help structure common hospital administration workflows and make patient and appointment information easier to manage.
+---
 
 ## Developer
 
-**Designed and developed by Gad Ishimwe** — Full-Stack Developer and Digital Product Builder based in Kigali, Rwanda.
+**Gad Ishimwe** — Full-Stack Developer and Digital Product Builder based in Kigali, Rwanda.
 
 - **GitHub:** [@gadishiimwe](https://github.com/gadishiimwe)
 - **Portfolio:** [gadishimwe.vercel.app](https://gadishimwe.vercel.app)
 - **LinkedIn:** [Gad Ishimwe](https://www.linkedin.com/in/gad-ishimwe/)
-
----
-
-*An application project focused on digitizing essential hospital and appointment-management workflows.*

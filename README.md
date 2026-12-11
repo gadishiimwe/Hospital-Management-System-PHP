@@ -1,38 +1,53 @@
 # Hospital Management System
 
-A PHP and MySQL application for managing hospital appointments and patient records. The project includes patient-facing pages and separate administration and doctor areas, with the original SQL schema and bundled interface assets.
+A web-based hospital management application built to organize patient information, doctor services, and appointment workflows. It includes dedicated areas for patients, doctors, and administrators, bringing key hospital interactions into a centralized system.
 
-## Technologies
+## Project Overview
 
-- PHP with MySQLi
-- MySQL
-- HTML, CSS, and JavaScript
+The application supports three main user roles:
 
-## Features
+- **Patients:** Create accounts, manage profile information, browse doctor availability, book appointments, and review appointment and medical history.
+- **Doctors:** Access appointment information and patient medical-history records relevant to their work.
+- **Administrators:** Manage doctors, specializations, patients, and appointments through an administration area.
 
-- Patient registration, login, and profile management
-- Browse doctor availability and book appointments
-- View appointment history and patient medical history
-- Administration pages for doctors, specializations, patients, and appointments
-- Doctor-facing appointment and medical-history pages
+## Key Features
 
-## Requirements
+- Patient registration, authentication, and profile management
+- Doctor and specialization management
+- Doctor availability browsing
+- Appointment booking and appointment history
+- Patient medical-history records
+- Separate patient, doctor, and administrator areas
+- Centralized management of core hospital records
 
-- Apache with PHP
-- MySQL
-- PHP MySQLi extension
+## Technology Stack
 
-XAMPP, WAMP, or an equivalent local PHP/MySQL stack can provide these services.
+- **Backend:** PHP
+- **Database:** MySQL
+- **Database access:** MySQLi
+- **Frontend:** HTML, CSS, JavaScript
 
-## Installation
+## Main Areas
 
-1. Copy the `hospital/` directory into your web server's document root.
-2. Create a MySQL database named `hms`.
-3. Import [`SQL File/hms.sql`](SQL%20File/hms.sql) into that database.
-4. Set the database host, username, password, and name in the application's configuration files:
-   - `hospital/hms/include/config.php`
-   - `hospital/hms/admin/include/config.php`
-   - `hospital/hms/doctor/include/config.php`
-5. Open `http://localhost/hospital/` in a browser.
+| Area | Purpose |
+|---|---|
+| Patient portal | Patient accounts, appointment booking, and history |
+| Doctor area | Appointment information and patient medical-history access |
+| Administration | Manage doctors, specializations, patients, and appointments |
+| Database | Store application accounts, appointments, and related records |
 
-Use local development credentials in the configuration files. Do not commit production database credentials or real patient data.
+## Project Purpose
+
+The project demonstrates how a web application can help structure common hospital administration workflows and make patient and appointment information easier to manage.
+
+## Developer
+
+**Designed and developed by Gad Ishimwe** — Full-Stack Developer and Digital Product Builder based in Kigali, Rwanda.
+
+- **GitHub:** [@gadishiimwe](https://github.com/gadishiimwe)
+- **Portfolio:** [gadishimwe.vercel.app](https://gadishimwe.vercel.app)
+- **LinkedIn:** [Gad Ishimwe](https://www.linkedin.com/in/gad-ishimwe/)
+
+---
+
+*An application project focused on digitizing essential hospital and appointment-management workflows.*

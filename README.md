@@ -3,13 +3,14 @@
 A PHP and MySQL application for managing hospital appointments and patient records. The project includes patient-facing pages and separate administration and doctor areas, with the original SQL schema and bundled interface assets.
 
 ## Technologies
-
 - PHP with MySQLi
+- SQL (MySQL)
+- HTML
+- CSS
+- JavaScript
 - MySQL
-- HTML, CSS, and JavaScript
 
 ## Features
-
 - Patient registration, login, and profile management
 - Browse doctor availability and book appointments
 - View appointment history and patient medical history
@@ -17,7 +18,6 @@ A PHP and MySQL application for managing hospital appointments and patient recor
 - Doctor-facing appointment and medical-history pages
 
 ## Requirements
-
 - Apache with PHP
 - MySQL
 - PHP MySQLi extension
@@ -25,7 +25,6 @@ A PHP and MySQL application for managing hospital appointments and patient recor
 XAMPP, WAMP, or an equivalent local PHP/MySQL stack can provide these services.
 
 ## Installation
-
 1. Copy the `hospital/` directory into your web server's document root.
 2. Create a MySQL database named `hms`.
 3. Import [`SQL File/hms.sql`](SQL%20File/hms.sql) into that database.

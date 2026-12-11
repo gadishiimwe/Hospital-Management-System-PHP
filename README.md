@@ -1,23 +1,38 @@
-# Hospital Management System (PHP)
+# Hospital Management System
 
-This repository contains a packaged PHP hospital management system project. The source archive is provided as a ZIP file in the repository.
+A PHP and MySQL application for managing hospital appointments and patient records. The project includes patient-facing pages and separate administration and doctor areas, with the original SQL schema and bundled interface assets.
 
-## Repository Contents
+## Technologies
 
-The repository currently provides the project as a ZIP archive. Download the archive from the repository, extract it locally, and review any included project documentation before configuring or running the application.
+- PHP with MySQLi
+- MySQL
+- HTML, CSS, and JavaScript
 
-## Getting Started
+## Features
 
-1. Open the repository's file list and download the ZIP archive.\n2. Extract it on your computer.\n3. Follow the setup instructions included with the extracted source.\n4. Configure the required local database or environment settings before running it.
+- Patient registration, login, and profile management
+- Browse doctor availability and book appointments
+- View appointment history and patient medical history
+- Administration pages for doctors, specializations, patients, and appointments
+- Doctor-facing appointment and medical-history pages
 
-## Developer
+## Requirements
 
-Developed by **Gad Ishimwe**, Full-Stack Developer based in Rwanda.
+- Apache with PHP
+- MySQL
+- PHP MySQLi extension
 
-- **Portfolio:** https://gadishimwe.vercel.app
-- **GitHub:** https://github.com/gadishiimwe
-- **LinkedIn:** https://www.linkedin.com/in/gad-ishimwe/
+XAMPP, WAMP, or an equivalent local PHP/MySQL stack can provide these services.
 
----
+## Installation
 
-Project development and repository maintenance by **Gad Ishimwe**.
+1. Copy the `hospital/` directory into your web server's document root.
+2. Create a MySQL database named `hms`.
+3. Import [`SQL File/hms.sql`](SQL%20File/hms.sql) into that database.
+4. Set the database host, username, password, and name in the application's configuration files:
+   - `hospital/hms/include/config.php`
+   - `hospital/hms/admin/include/config.php`
+   - `hospital/hms/doctor/include/config.php`
+5. Open `http://localhost/hospital/` in a browser.
+
+Use local development credentials in the configuration files. Do not commit production database credentials or real patient data.
